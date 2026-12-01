@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit Price Comparator</title>
+<style>
+body{font-family:Arial;background:#ecfdf5;padding:25px}
+main{max-width:480px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#047857;color:white;border:0;cursor:pointer}
+.result{background:#d1fae5;padding:12px;margin:10px 0;border-radius:6px}
+</style>
+</head>
+<body>
+<main>
+<h1>Unit Price Comparator</h1>
+<h3>Product A</h3>
+<input id="priceA" type="number" min="0" step="any" placeholder="Price">
+<input id="quantityA" type="number" min="0" step="any" placeholder="Quantity">
+<h3>Product B</h3>
+<input id="priceB" type="number" min="0" step="any" placeholder="Price">
+<input id="quantityB" type="number" min="0" step="any" placeholder="Quantity">
+<button id="compare">Compare Products</button>
+<div id="result" class="result">Comparison will appear here.</div>
+</main>
+<script>
+const fields=["priceA","quantityA","priceB","quantityB"];
+const get=id=>document.getElementById(id);
+get("compare").onclick=()=>{
+const values=fields.map(id=>Number(get(id).value));
+if(fields.some(id=>get(id).value.trim()==="")||
+values.some(n=>!Number.isFinite(n)||n<0)||
+values[1]===0||values[3]===0){
+get("result").textContent="Enter valid prices and quantities.";
+return;
+}
+const [pa,qa,pb,qb]=values;
+const a=pa/qa,b=pb/qb;
+let message="Both products have the same unit price.";
+if(a<b)message="Product A offers better value.";
+if(b<a)message="Product B offers better value.";
+get("result").textContent=
+"Product A: "+a.toFixed(2)+" per unit | "+
+"Product B: "+b.toFixed(2)+" per unit. "+message;
+};
+</script>
+</body>
+</html>
