@@ -1,1 +1,12 @@
-# unit-price-comparator
+# Unit Price Comparator
+
+A simple tool for comparing product prices.
+
+## Features
+- Enter product prices
+- Enter product quantities
+- Calculate unit prices
+- Compare product values
+
+## Purpose
+To help users find better value when shopping.
