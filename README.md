@@ -10,3 +10,5 @@ A simple tool for comparing product prices.
 
 ## Purpose
 To help users find better value when shopping.
+## Usage
+Enter product prices and quantities to compare their unit costs.
