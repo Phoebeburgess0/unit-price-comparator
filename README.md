@@ -12,3 +12,5 @@ A simple tool for comparing product prices.
 To help users find better value when shopping.
 ## Usage
 Enter product prices and quantities to compare their unit costs.
+## Example
+Compare a $5 product weighing 500 grams with a $9 product weighing 1 kilogram.
