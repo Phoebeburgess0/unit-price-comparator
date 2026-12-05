@@ -14,3 +14,5 @@ To help users find better value when shopping.
 Enter product prices and quantities to compare their unit costs.
 ## Example
 Compare a $5 product weighing 500 grams with a $9 product weighing 1 kilogram.
+## Project Goals
+Help users compare product value more effectively.
