@@ -16,3 +16,6 @@ Enter product prices and quantities to compare their unit costs.
 Compare a $5 product weighing 500 grams with a $9 product weighing 1 kilogram.
 ## Project Goals
 Help users compare product value more effectively.
+## Key Benefits
+- Easy price comparisons
+- Better purchasing decisions
