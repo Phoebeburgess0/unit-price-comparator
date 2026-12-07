@@ -19,3 +19,5 @@ Help users compare product value more effectively.
 ## Key Benefits
 - Easy price comparisons
 - Better purchasing decisions
+## Future Improvements
+- Support simultaneous comparison of multiple products.
