@@ -21,3 +21,5 @@ Help users compare product value more effectively.
 - Better purchasing decisions
 ## Future Improvements
 - Support simultaneous comparison of multiple products.
+## Usage Tips
+Use consistent measurement units when comparing products.
