@@ -23,3 +23,5 @@ Help users compare product value more effectively.
 - Support simultaneous comparison of multiple products.
 ## Usage Tips
 Use consistent measurement units when comparing products.
+## Testing Checklist
+- [ ] Verify unit prices using known product quantities.
